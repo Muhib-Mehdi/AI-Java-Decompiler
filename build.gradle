@@ -1,0 +1,60 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group 'com.aidecompiler'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+javafx {
+    version = "21.0.1"
+    modules = [ 'javafx.controls', 'javafx.fxml', 'javafx.web' ]
+}
+
+dependencies {
+    // ASM for bytecode manipulation
+    implementation 'org.ow2.asm:asm:9.7'
+    implementation 'org.ow2.asm:asm-util:9.7'
+    implementation 'org.ow2.asm:asm-tree:9.7'
+    implementation 'org.ow2.asm:asm-analysis:9.7'
+
+    // JSON for AI Bridge
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // RichTextFX for code editing area
+    implementation 'org.fxmisc.richtext:richtextfx:0.11.0'
+
+    // Google Gemini AI (using OkHttp for HTTP requests)
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    
+    // Environment variable loading
+    implementation 'io.github.cdimascio:dotenv-java:3.0.0'
+
+    // Groovy for plugin system
+    implementation 'org.apache.groovy:groovy:4.0.15'
+    implementation 'org.apache.groovy:groovy-jsr223:4.0.15'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.9.2'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.9.2'
+}
+
+application {
+    mainClass = 'com.aidecompiler.ui.DecompilerApp'
+    applicationDefaultJvmArgs = [
+        '--add-opens=javafx.graphics/com.sun.glass.utils=ALL-UNNAMED',
+        '--add-opens=javafx.graphics/com.sun.marlin=ALL-UNNAMED',
+        '--add-opens=java.base/sun.misc=ALL-UNNAMED',
+        '--add-exports=javafx.graphics/com.sun.javafx.application=ALL-UNNAMED',
+        '-XX:+IgnoreUnrecognizedVMOptions',
+        '-Djava.util.logging.config.file=NONE'
+    ]
+}
+
+test {
+    useJUnitPlatform()
+}

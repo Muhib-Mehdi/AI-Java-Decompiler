@@ -1,0 +1,211 @@
+/* Main Root & Background */
+.root {
+    -fx-font-family: 'Segoe UI', 'Inter', sans-serif;
+    -fx-background-color: #1e1e1e;
+    /* Standard dark IDE background */
+}
+
+/* Base Panel Styles */
+.start-screen,
+.border-pane,
+.stack-pane {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Typography */
+.label {
+    -fx-text-fill: #cccccc;
+    -fx-font-size: 13px;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 0 0 20 0;
+}
+
+/* Buttons (Professional Style) */
+.button {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 4;
+    -fx-border-color: #555555;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-padding: 6 12;
+}
+
+.button:hover {
+    -fx-background-color: #4a4a4a;
+    -fx-border-color: #666666;
+}
+
+.button:pressed {
+    -fx-background-color: #323232;
+}
+
+/* Primary Action Buttons */
+.button.primary {
+    -fx-background-color: #0e639c;
+    /* VS Code Blue */
+    -fx-border-color: #1177bb;
+}
+
+.button.primary:hover {
+    -fx-background-color: #1177bb;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 4;
+    -fx-border-color: #555555;
+    -fx-border-radius: 4;
+    -fx-text-fill: white;
+}
+
+.combo-box .cell {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+
+.combo-box .list-view {
+    -fx-background-color: #252526;
+    -fx-border-color: #454545;
+}
+
+.combo-box .list-view .list-cell {
+    -fx-text-fill: #cccccc;
+    -fx-padding: 4 8;
+}
+
+.combo-box .list-view .list-cell:filled:selected,
+.combo-box .list-view .list-cell:filled:hover {
+    -fx-background-color: #094771;
+    -fx-text-fill: white;
+}
+
+/* TextArea (Code View) */
+.text-area {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: #e0e0e0;
+    /* Brighter text for standard TextArea content */
+}
+
+.text-area .content {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #3c3c3c;
+    -fx-border-width: 1;
+}
+
+.text-area:focused .content {
+    -fx-border-color: #007fd4;
+}
+
+.text-area .text {
+    -fx-fill: #e0e0e0;
+    /* Brighter text for Text nodes inside */
+    -fx-font-family: 'Consolas', 'JetBrains Mono', monospace;
+    -fx-font-size: 13px;
+}
+
+/* ScrollBar Customization */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #424242;
+    -fx-background-radius: 3;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #4f4f4f;
+}
+
+/* Drag & Drop Zone */
+.drop-zone {
+    -fx-border-color: #007fd4;
+    -fx-border-width: 2;
+    -fx-border-style: dashed;
+    -fx-background-color: rgba(0, 127, 212, 0.1);
+}
+
+/* Toggle Button */
+.toggle-button {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 4;
+    -fx-border-color: #555555;
+    -fx-border-radius: 4;
+    -fx-text-fill: #cccccc;
+    -fx-padding: 6 12;
+}
+
+.toggle-button:selected {
+    -fx-background-color: #094771;
+    -fx-text-fill: white;
+    -fx-border-color: #007fd4;
+}
+
+/* CheckBox */
+.check-box {
+    -fx-text-fill: #cccccc;
+}
+
+.check-box .box {
+    -fx-background-color: #3c3c3c;
+    -fx-border-color: #555555;
+    -fx-border-radius: 2;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #007fd4;
+    -fx-border-color: #007fd4;
+}
+
+.check-box .mark {
+    -fx-background-color: white;
+}
+
+/* Progress Bar */
+.progress-bar {
+    -fx-accent: #007fd4;
+}
+
+.progress-bar .track {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 2;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #007fd4;
+    -fx-background-radius: 2;
+    -fx-padding: 4px;
+}
+
+/* SplitPane */
+.split-pane {
+    -fx-background-color: transparent;
+}
+
+.split-pane>.split-pane-divider {
+    -fx-background-color: #3c3c3c;
+    -fx-padding: 0 1;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #252526;
+    -fx-text-fill: #cccccc;
+    -fx-border-color: #454545;
+    -fx-font-size: 12px;
+    -fx-padding: 6;
+}

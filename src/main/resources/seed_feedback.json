@@ -1,0 +1,23 @@
+[
+  {
+    "id": "seed1",
+    "bytecodeSnippet": "Class: HelloWorld\nMethod: main ([Ljava/lang/String;)V\n  GETSTATIC java/lang/System.out : Ljava/io/PrintStream;\n  LDC \"Hello, World!\"\n  INVOKEVIRTUAL java/io/PrintStream.println (Ljava/lang/String;)V\n  RETURN",
+    "userCorrection": "public class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}",
+    "rating": 5,
+    "timestamp": 1700000000000
+  },
+  {
+    "id": "seed2",
+    "bytecodeSnippet": "Class: Calculator\nMethod: add (II)I\n  ILOAD 1\n  ILOAD 2\n  IADD\n  IRETURN",
+    "userCorrection": "public class Calculator {\n    public int add(int a, int b) {\n        return a + b;\n    }\n}",
+    "rating": 5,
+    "timestamp": 1700000000001
+  },
+  {
+    "id": "seed3",
+    "bytecodeSnippet": "Class: Looper\nMethod: count (I)V\n  ICONST_0\n  ISTORE 2\n L0\n  ILOAD 2\n  ILOAD 1\n  IF_ICMPGE L1\n  IINC 2 1\n  GOTO L0\n L1\n  RETURN",
+    "userCorrection": "public class Looper {\n    public void count(int max) {\n        for (int i = 0; i < max; i++) {\n        }\n    }\n}",
+    "rating": 5,
+    "timestamp": 1700000000002
+  }
+]
